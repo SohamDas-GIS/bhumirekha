@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sohamdas-gis.github.io/bhumirekha/sitemap.xml
