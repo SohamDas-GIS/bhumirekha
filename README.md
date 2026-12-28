@@ -1,5 +1,7 @@
 # BhumiRekha
 
+Version 1.0.0
+
 **See how the land in a district changed over ten years, from free satellite images, in your web browser.**
 
 ### [Open the website](https://sohamdas-gis.github.io/bhumirekha/) · [Map your own district](https://sohamdas-gis.github.io/bhumirekha/portal.html)
@@ -63,6 +65,7 @@ Your study areas, samples and maps stay in your browser. They are lost if you cl
 
 - Landsat images: courtesy of the U.S. Geological Survey
 - Boundaries and street map: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL
+- Satellite background: [EOxCloudless](https://cloudless.eox.at) 2020 by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2020), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), non-commercial use only
 - Sample suggestions: [ESA WorldCover 2020](https://esa-worldcover.org/), CC BY 4.0
 - Map display: [Leaflet](https://leafletjs.com/), BSD 2-Clause
 - The logo and the banner were made with an AI image tool
